@@ -1,0 +1,9 @@
+{
+  "name": "Minas Ponto",
+  "description": "Sistema de Ponto Eletrônico Inteligente (REP-P) em conformidade com a Portaria 671 e CLT.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
